@@ -228,7 +228,7 @@ while True:
     cv2.putText(img, "Ganti Filter: Jempol & Kelingking", (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
     cv2.putText(img, f"Filter Aktif: {filters[current_filter]}", (10, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
 
-    cv2.imshow('RETROLENS Pake Python', img)
+    cv2.imshow('handTrack Pake Python', img)
     
     key = cv2.waitKey(1) & 0xFF
     if key == ord('q'):
