@@ -90,6 +90,11 @@ Pastikan virtual environment sudah aktif, lalu jalankan:
 python main.py
 ```
 
+atau aktifkan virtual environment dan langsung jalankan:
+```bash
+.\venv\Scripts\python.exe main.py
+```
+
 Pada macOS atau Linux tanpa virtual environment, gunakan `python3` sebagai pengganti `python`.
 
 Setelah dijalankan, jendela kamera akan terbuka dengan judul "handTrack Pake Python". Informasi filter yang sedang aktif ditampilkan di pojok kiri atas jendela.
